@@ -1,5 +1,0 @@
-# Уровни логирования: on - записывать, off - не записывать.
-program_info=on
-game_info=on
-program_error=on
-game_error=on
