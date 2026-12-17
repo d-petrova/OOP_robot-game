@@ -1,0 +1,7 @@
+build/
+game
+savegame.txt
+savegame.txt.tmp
+*.log
+*.o
+*.d
