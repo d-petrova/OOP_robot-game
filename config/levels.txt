@@ -1,0 +1,45 @@
+; Формат уровня:
+;   level
+;   size <ширина> <высота>
+;   row <символы карты>    (количество = <высота> строк)
+;   player <x> <y>
+;   status <x> <y> <slowdown|overload|burning|shield>   (0-2 на клетку)
+;   enemy <x> <y> <ранг> <healing|teleportation>        (минимум один)
+;   end
+; Символы карты: . проходимая, 2 и 3 проходимая с большей стоимостью, # стена.
+; Координаты: x - столбец, y - строка, отсчёт с нуля.
+
+level
+size 8 6
+row ........
+row ..##....
+row ........
+row ....2...
+row ........
+row ........
+player 0 0
+status 4 1 burning
+status 5 3 shield
+enemy 6 4 1 healing
+enemy 7 1 1 teleportation
+end
+
+level
+size 10 8
+row ..........
+row ..##..#...
+row ..........
+row ...22.....
+row ..........
+row ..#...33..
+row ..........
+row ..........
+player 0 0
+status 4 2 slowdown
+status 4 2 burning
+status 6 5 overload
+status 8 6 shield
+enemy 9 7 2 teleportation
+enemy 7 3 2 healing
+enemy 2 6 3 healing
+end
